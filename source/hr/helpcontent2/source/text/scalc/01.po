@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: https://bugs.libreoffice.org/enter_bug.cgi?product=LibreOffice&bug_status=UNCONFIRMED&component=UI\n"
-"POT-Creation-Date: 2026-11-18 13:31+0100\n"
+"POT-Creation-Date: 2026-12-08 18:14+0100\n"
 "PO-Revision-Date: 2025-03-04 15:52+0000\n"
 "Last-Translator: Anonymous <noreply@weblate.org>\n"
 "Language-Team: Croatian <https://translations.documentfoundation.org/projects/libo_help-master/textscalc01/hr/>\n"
@@ -57589,13 +57589,13 @@ msgctxt ""
 msgid "For example, when Format = 0, the pt-BR locale uses semicolons as function  separator."
 msgstr ""
 
-#. U6v2t
+#. QUQrB
 #: func_array2text.xhp
 msgctxt ""
 "func_array2text.xhp\n"
 "par_id281792439393541\n"
 "help.text"
-msgid "<input>=ARRAYTOTEXT(A1:B4;0)</input> returns <literal>VERDADEIRO; Rio de Janeiro; 123,456; 123,45; Hello World!; #DIV/0!; ; 46237</literal>"
+msgid "<input>=ARRAYTOTEXT(A1:B4;0)</input> returns <literal>VERDADEIRO; Rio de Janeiro; 123,456; 1234,68; Hello World; #DIV/0!; ; 46237</literal>"
 msgstr ""
 
 #. yhN3i
@@ -57607,13 +57607,13 @@ msgctxt ""
 msgid "When Format = 1, the pt-BR locale uses dots as column separators, and semicolons as row separators."
 msgstr ""
 
-#. 5KbBB
+#. nAdLn
 #: func_array2text.xhp
 msgctxt ""
 "func_array2text.xhp\n"
 "par_id561792439504971\n"
 "help.text"
-msgid "<input>=ARRAYTOTEXT(A1:B4;1)</input> returns <literal>{VERDADEIRO.\"Rio de Janeiro\";123,456.123,45;\"Hello World!\".#DIV/0!;.46237}</literal>."
+msgid "<input>=ARRAYTOTEXT(A1:B4;1)</input> returns <literal>{VERDADEIRO.\"Rio de Janeiro\";123,456.1234,68;\"Hello World\".#DIV/0!;.46237}</literal>."
 msgstr ""
 
 #. n44o5
@@ -67903,22 +67903,49 @@ msgctxt ""
 msgid "<emph>Calculation</emph> must be the last argument in the LET function."
 msgstr ""
 
-#. vGdpF
+#. 4Pykj
 #: func_let.xhp
 msgctxt ""
 "func_let.xhp\n"
-"par_id121717701196975\n"
+"par_id701796201500736\n"
 "help.text"
-msgid "Calculate the molar mass of the water molecule knowing that the molecule has 2 hydrogen atoms and one oxygen atom."
+msgid "Suppose we have a extensive calculation such as"
 msgstr ""
 
-#. s46BC
+#. AfXWg
 #: func_let.xhp
 msgctxt ""
 "func_let.xhp\n"
-"par_id311717701158800\n"
+"par_id721796202336590\n"
 "help.text"
-msgid "<input>=LET(mHydro; HLOOKUP(\"Hydrogen\"; $A$1:$DO$4; 4; 0); mOxy; HLOOKUP(\"Oxygen\"; $A$1:$DO$4; 4; 0); \"The molar mass of water is \"&(mOxy+2*mHydro)&\" g/mol\")</input> returns \"The molar mass of water is 18.015 g/mol\"."
+msgid "<input>=COS(PI()*EXP(A1+35)/180)</input>"
+msgstr ""
+
+#. F6mKL
+#: func_let.xhp
+msgctxt ""
+"func_let.xhp\n"
+"par_id581796201792545\n"
+"help.text"
+msgid "and we want to compute"
+msgstr ""
+
+#. qq867
+#: func_let.xhp
+msgctxt ""
+"func_let.xhp\n"
+"par_id51796202502809\n"
+"help.text"
+msgid "The formula for <literal>y</literal> would be  <input>=COS(PI()*EXP(A1+35)/180)^3 + COS(PI()*EXP(A1+35)/180)^2 + COS(PI()*EXP(A1+35)/180) + 1</input>"
+msgstr ""
+
+#. HwAiZ
+#: func_let.xhp
+msgctxt ""
+"func_let.xhp\n"
+"par_id81796203068142\n"
+"help.text"
+msgid "Using the LET function, it becomes <input>=LET(x,COS(PI()*EXP(A1+35)/180),x^3+x^2+x+1)</input>"
 msgstr ""
 
 #. TGwea
